@@ -1,6 +1,9 @@
 def permutations(array)
-  # Write a method that takes in an array of integers and returns an array of
-  # all possible permutations of the original array. The permutations of a set
+  return [array] if array.empty? # Write a method that takes in an array of integers and returns an array ofall possible permutations of the original array. The permutations of a set
+
+  array.each do |v|
+    array.push
+  end
   # are the different ways the elements can be arranged.
   #
   # For simplicity, the integers are guaranteed to not repeat.
