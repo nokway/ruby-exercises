@@ -1,19 +1,35 @@
 def permutations(array)
-  return [array] if array.empty? # Write a method that takes in an array of integers and returns an array ofall possible permutations of the original array. The permutations of a set
+  permutations_return = []
+   return [[array]] if array.length == 1
 
-  array.each do |v|
-    array.push
+  array.each_with_index do |v, i|
+    case permutations_return
+    in [*, [v, *], *]
+      next
+    else
+    
+      # array.insert(0, array.delete_at(i)) # Switch the positions of the current item with the first item, 
+      
+      
+      # For each permutation, we have to insert the first value to each index 
+  
+      # 
+      
+    end
   end
-  # are the different ways the elements can be arranged.
-  #
-  # For simplicity, the integers are guaranteed to not repeat.
-  #
-  # Examples:
-  # `permutations([1, 2, 3])` has six different permutations (or ways the elements can be arranged)
-  #  it should return `[[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]`
-  #
-  # `permutations([])` returns `[[]]`, as there's only one arrangement of an empty set
-  #
-  # NOTE: the tests do not check for ordering, so a return of `[[1, 2], [2, 1]]`
-  # will be treated the same as `[[2, 1], [1, 2]]`
+  return permutations_return
+  
+  
+
+
+  
 end
+
+
+
+
+
+
+
+ 
+p permutations([1, 2, 3, 4])
